@@ -96,4 +96,100 @@ export const projects: Project[] = [
     },
     stack: ['Web scraping', 'GitHub Actions', 'Email notifications'],
   },
+  {
+    date: 'Fall 2025',
+    title: 'AI-Generated Image Detector',
+    sections: {
+      context: [
+        'Built with Edge Labs, UNC’s computer science club.',
+        'AI images were getting hard to tell apart from real photos.',
+      ],
+      build: [
+        'Trained an ML image classifier that scores how likely an image is AI-generated vs. real.',
+      ],
+    },
+    stack: ['Python', 'Machine learning'],
+  },
+  {
+    date: 'Spring 2026',
+    title: 'Chatbot for PORCH',
+    sections: {
+      context: [
+        'Technical team project with the UNC AI Consulting Club.',
+        'PORCH is a Chapel Hill hunger-relief nonprofit.',
+      ],
+      build: ['Built an AI chatbot for the organization and presented it to them.'],
+    },
+  },
+  {
+    date: 'Spring 2026',
+    title: 'GLC Stone: Site, Ads and Estimate Funnel',
+    sections: {
+      context: [
+        'A granite and quartz countertop fabricator in Connecticut needed a new website and more leads.',
+        'Started as a Celestia Solutions client.',
+      ],
+      build: [
+        'Rebuilt the company website, then took over its digital marketing.',
+        'Run its Meta ad campaigns, with Claude and the Meta Ads MCP automating the ad management.',
+        'Built an automated free-estimate funnel and a Claude automation that answers each ad lead.',
+      ],
+      outcome: ['Faster quote turnaround for the owners and their customers.'],
+    },
+    stack: ['Next.js', 'Meta Ads', 'Claude', 'MCP'],
+    links: [{ label: 'glcstone.com', href: 'https://glcstone.com' }],
+  },
+  {
+    date: 'Spring 2026',
+    title: 'uncsep.com',
+    sections: {
+      context: [
+        'Sigma Eta Pi, UNC’s entrepreneurship fraternity, was on an old Wix site. I’m its VP of Technology.',
+      ],
+      build: [
+        'Rebuilt the site with Claude Code on Astro and Cloudflare.',
+        'Cataloged 2,000+ chapter photos with Claude vision subagents.',
+      ],
+    },
+    stack: ['Astro', 'Cloudflare', 'Claude Code'],
+    links: [{ label: 'uncsep.com', href: 'https://uncsep.com' }],
+  },
+  {
+    date: 'Summer 2026',
+    title: 'Bug-Report Pipeline at Arrow',
+    sections: {
+      context: [
+        'Arrow is a fitness app with 1M+ downloads. Crash reports and beta-tester feedback lived in different places.',
+      ],
+      build: [
+        'Claude routines pull crash reports from App Store Connect and tester reports from a custom Discord bot.',
+        'They triage each report and file Jira tickets, with a daily sweep.',
+      ],
+      outcome: ['Bug reports reach Jira end to end with no manual work.'],
+    },
+    stack: ['Claude', 'MCP', 'Jira', 'Discord'],
+  },
+  {
+    date: 'August 2026',
+    title: 'An Agentic Workspace for School',
+    sections: {
+      context: ['I wanted one place that runs my semester instead of a dozen tabs.'],
+      build: [
+        'A Claude Code workspace connected to Canvas over MCP.',
+        'A skill that turns lecture transcripts into course notes, plus an OCR-indexed course catalog.',
+      ],
+    },
+    stack: ['Claude Code', 'MCP', 'Canvas LMS'],
+  },
+  {
+    date: 'Fall 2026',
+    title: 'iOS Templating App for Stone Fabricators',
+    sections: {
+      context: [
+        'Fabricators measure kitchens for countertops by drawing templates by hand, or pay for expensive software.',
+      ],
+      build: ['Built a native iOS app with Claude Code that replaces the hand-drawn templates.'],
+    },
+    stack: ['Swift', 'SwiftUI', 'Claude Code'],
+  },
 ]
