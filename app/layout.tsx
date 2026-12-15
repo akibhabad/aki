@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     default: 'Aki Bhabad',
     template: '%s — Aki Bhabad',
   },
-  description: 'Writing, projects, and ideas.',
+  description: 'Writing, work, and ideas.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

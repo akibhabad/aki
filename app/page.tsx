@@ -22,9 +22,7 @@ const intro: Part[][] = [
     ', a short-form slideshow and video editor, and running its Instagram growth.',
   ],
   [
-    'I’m also a product & software intern at Arrow (a fitness app with 1M+ downloads), where I built the AI nutrition coach. Through my studio ',
-    { label: 'Celestia Solutions', href: 'https://celestiasolutions.cloud' },
-    ', I build websites, ads and internal tools for small businesses like ',
+    'I’ve worked on product at Arrow (a fitness app with 1M+ downloads), where I built the AI nutrition coach, and I build the website, ads and internal tools for ',
     { label: 'GLC Stone', href: 'https://glcstone.com' },
     '.',
   ],
@@ -50,7 +48,7 @@ const work: WorkItem[] = [
   },
   {
     org: 'Arrow Fitness',
-    role: 'Product & software intern',
+    role: 'Product',
     detail: 'Built and backtested the AI nutrition coach; automated bug reports into Jira.',
     when: '2026 –',
   },
@@ -69,13 +67,6 @@ const work: WorkItem[] = [
     when: '2026 –',
   },
   {
-    org: 'Celestia Solutions',
-    href: 'https://celestiasolutions.cloud',
-    role: 'Founder',
-    detail: 'Web development and digital marketing for small-business clients.',
-    when: '2025 –',
-  },
-  {
     org: 'Vizium360',
     role: 'Software intern',
     detail: 'Built a RAG chatbot on company data on AWS; shipped PHP/MySQL features.',
@@ -84,7 +75,6 @@ const work: WorkItem[] = [
 ]
 
 const links = [
-  { href: '/projects', label: 'Projects', internal: true },
   { href: '/writing', label: 'Writing', internal: true },
   { href: '/astro', label: 'Astrophotography', internal: true },
   { href: 'https://x.com/akibhabad', label: 'X' },
@@ -172,9 +162,6 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
-            <Link href="/projects" className="home-work-more">
-              Things I’ve built →
-            </Link>
           </section>
 
           <nav className="home-linkrow" aria-label="Elsewhere">

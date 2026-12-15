@@ -7,7 +7,6 @@ import { useEffect, useState } from 'react'
 const links = [
   { href: '/', label: 'Home' },
   { href: '/writing', label: 'Writing' },
-  { href: '/projects', label: 'Projects' },
   { href: '/library', label: 'Library' },
   { href: '/astro', label: 'Astrophotography' },
 ]

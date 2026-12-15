@@ -512,16 +512,6 @@ a {
   line-height: 1.55;
   color: #7a7a7a;
 }
-.home-work-more {
-  display: inline-block;
-  margin-top: 0.9rem;
-  font-family: system-ui, sans-serif;
-  font-size: 0.84rem;
-  color: #cfcfcf;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.135);
-}
-.home-work-more:hover { color: #fff; border-bottom-color: #8a8a8a; }
-
 .home-linkrow {
   display: flex;
   flex-wrap: wrap;
