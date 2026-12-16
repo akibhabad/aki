@@ -58,7 +58,7 @@ export default function HomePage() {
 
       <ul className="mini-list">
         <li>
-          Head of growth @{' '}
+          Head of growth{' '}
           <a href="https://tryvolume.app" target="_blank" rel="noreferrer"><VolumeLogo />Volume</a>
         </li>
         <li><Link href="/writing">Writing</Link></li>
