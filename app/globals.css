@@ -635,3 +635,18 @@ body:has(.mini) .site-footer { display: none; }
   .mini { padding: 0 1.5rem; }
   .mini-name { font-size: 2.1rem; }
 }
+.mini-list a { white-space: nowrap; }
+.mini-volume-mark {
+  display: inline-block;
+  width: 1.15em;
+  height: auto;
+  margin-right: 0.35em;
+  vertical-align: -0.08em;
+}
+.mini-links a {
+  display: inline-flex;
+  vertical-align: -0.2em;
+  border-bottom: none;
+  color: #a8a8a8;
+}
+.mini-links a:hover { color: #f2f2f2; }
