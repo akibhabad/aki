@@ -50,6 +50,19 @@ function VolumeLogo() {
   )
 }
 
+// Where the "photography" half of Astrophotography goes. No page or account yet:
+// until Aki picks one, it renders as a link with nowhere to go.
+const PHOTOGRAPHY_HREF: string | null = null
+
+// Small arrow beside a link: 'ne' points top right, 'nw' top left
+function Arrow({ dir }: { dir: 'ne' | 'nw' }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 12 12" className={`mini-arrow mini-arrow-${dir}`} fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
+      {dir === 'ne' ? <path d="M3 9 9 3M4 3h5v5" /> : <path d="M9 9 3 3M8 3H3v5" />}
+    </svg>
+  )
+}
+
 export default function HomePage() {
   return (
     <div className="mini">
@@ -59,10 +72,17 @@ export default function HomePage() {
       <ul className="mini-list">
         <li>
           Head of growth{' '}
-          <a href="https://tryvolume.app" target="_blank" rel="noreferrer"><VolumeLogo />Volume</a>
+          <a href="https://tryvolume.app" target="_blank" rel="noreferrer"><VolumeLogo />Volume<Arrow dir="ne" /></a>
         </li>
-        <li><Link href="/writing">Writing</Link></li>
-        <li><Link href="/astro">Astro</Link></li>
+        <li><Link href="/writing">Writing<Arrow dir="ne" /></Link></li>
+        <li className="mini-astro">
+          <Link href="/astro"><Arrow dir="nw" />Astro</Link>
+          {PHOTOGRAPHY_HREF ? (
+            <a href={PHOTOGRAPHY_HREF}>photography<Arrow dir="ne" /></a>
+          ) : (
+            <a aria-disabled="true">photography<Arrow dir="ne" /></a>
+          )}
+        </li>
         <li>
           Creation
           <span className="mini-links">

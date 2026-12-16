@@ -650,3 +650,19 @@ body:has(.mini) .site-footer { display: none; }
   color: #a8a8a8;
 }
 .mini-links a:hover { color: #f2f2f2; }
+.mini-arrow {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  color: #7a7a7a;
+  vertical-align: 0.32em;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+.mini-arrow-ne { margin-left: 0.18em; }
+.mini-arrow-nw { margin-right: 0.18em; }
+.mini-list a:hover .mini-arrow { color: #f2f2f2; }
+.mini-list a:hover .mini-arrow-ne { transform: translate(1px, -1px); }
+.mini-list a:hover .mini-arrow-nw { transform: translate(-1px, -1px); }
+/* Astro + photography read as one word: no gap between the two links */
+.mini-astro a + a { margin-left: 0; }
+.mini-list a[aria-disabled] { cursor: default; }
