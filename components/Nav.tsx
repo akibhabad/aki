@@ -27,6 +27,9 @@ export default function Nav() {
     return () => window.removeEventListener('keydown', onKey)
   }, [open])
 
+  // the home page is just the name and a few lines: no nav
+  if (pathname === '/') return null
+
   return (
     <header className="site-nav">
       <div className="site-nav-inner">
