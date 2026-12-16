@@ -19,15 +19,15 @@ const intro: Part[][] = [
   [
     'Right now I’m building at ',
     { label: 'Volume', href: 'https://tryvolume.app', icon: 'volume' },
-    ', a short-form slideshow and video editor, and running its Instagram growth.',
+    ', content intelligence for marketers and their AI agents. I run our X account, cut the launch videos, and built the AI agents in our Slack that turn ideas into posts.',
   ],
   [
-    'I’ve worked on product at Arrow (a fitness app with 1M+ downloads), where I built the AI nutrition coach, and I build the website, ads and internal tools for ',
+    'I’ve also worked on product at Arrow, a fitness app with 1M+ downloads, and I run ads and build internal software for ',
     { label: 'GLC Stone', href: 'https://glcstone.com' },
-    '.',
+    ', a local business.',
   ],
   [
-    'I study computer science at UNC, where I’m VP of Technology at Sigma Eta Pi. On the side I make AI explainers as ',
+    'I study computer science at UNC. On the side I make AI explainers as ',
     { label: '@gpt.aki', href: 'https://www.instagram.com/gpt.aki', icon: 'instagram' },
     ', write about where the tech is going, and photograph the ',
     { label: 'night sky', href: '/astro', internal: true },
@@ -42,35 +42,22 @@ const work: WorkItem[] = [
   {
     org: 'Volume',
     href: 'https://tryvolume.app',
-    role: 'Building, growth',
-    detail: 'Faceless reels and the Instagram account for a slideshow and video editor.',
+    role: 'Growth & AI systems',
+    detail: 'Run @usevolume on X (13K+ followers), cut the launch videos, built our Slack agents and content dashboard.',
     when: '2026 –',
   },
   {
     org: 'Arrow Fitness',
     role: 'Product',
-    detail: 'Built and backtested the AI nutrition coach; automated bug reports into Jira.',
+    detail: 'Prototyped the AI nutrition coach, worked on design, built AI workflows that automate bug fixes.',
     when: '2026 –',
   },
   {
     org: 'GLC Stone',
     href: 'https://glcstone.com',
-    role: 'Web, ads & tools',
-    detail: 'Rebuilt the site, run the Meta ads, built the estimate funnel and an iOS templating app.',
+    role: 'Ads & internal tools',
+    detail: 'Scaled paid ads, built an internal iOS templating app, now rolling out an AI-native ERP to replace redundant workflows.',
     when: '2026 –',
-  },
-  {
-    org: 'Sigma Eta Pi',
-    href: 'https://uncsep.com',
-    role: 'VP of Technology',
-    detail: 'Rebuilt uncsep.com and run the chapter’s tech at UNC’s entrepreneurship fraternity.',
-    when: '2026 –',
-  },
-  {
-    org: 'Vizium360',
-    role: 'Software intern',
-    detail: 'Built a RAG chatbot on company data on AWS; shipped PHP/MySQL features.',
-    when: '2024 – 25',
   },
 ]
 
